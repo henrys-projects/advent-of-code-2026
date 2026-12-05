@@ -2,7 +2,7 @@ import math
 from collections import Counter
 
 with open("input.txt") as input_file:
-    input_lines = input_file.readlines()
+    input_lines = input_file.read().splitlines()
 
 ids = [int(line) for line in input_lines]
 
