@@ -1,7 +1,7 @@
 from microwave_buttons import BackspaceButton, OctalButton, ReplaceButton, DivideButton, MultiplyButton, AppendButton
 
 
-def parse_button(definition: str):
+def parse_button(definition):
     definition = definition[1:-1]
 
     if definition == "bksp":
